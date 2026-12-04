@@ -49,4 +49,4 @@ all: check infra config dns deploy
 # prvo DNS zapisi (dok BIND jos radi), pa VM
 destroy:
 	-$(TF_DNS) destroy -auto-approve -input=false
-	$(TF_VM) destroy -auto-approve -input=false
+	$(TF_VM) destroy -auto-approve -input=false -refresh=false
